@@ -20,6 +20,8 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+application-config/local/
+!*.env.example
 
 # Local configuration
 application-local.yml
